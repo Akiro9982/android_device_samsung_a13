@@ -519,7 +519,6 @@ vendor/etc/wifi/mx140_wlan_t.hcf:vendor/firmware/wifi/mx140_wlan_t.hcf
 vendor/etc/wifi/mx140_wlan_t_sw.hcf:vendor/firmware/wifi/mx140_wlan_t_sw.hcf
 vendor/etc/wifi/platform.txt:vendor/firmware/wifi/platform.txt
 vendor/etc/wifi/slsi_reg_database.bin:vendor/firmware/wifi/slsi_reg_database.bin
-vendor/lib64/libwifi-hal.so
 
 # A13
 vendor/etc/init/init.nfc.samsung.rc
