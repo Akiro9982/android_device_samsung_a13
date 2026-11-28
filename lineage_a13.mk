@@ -10,7 +10,6 @@ PRODUCT_NAME := lineage_a13
 PRODUCT_DEVICE := a13
 PRODUCT_SYSTEM_DEVICE := a13
 
-# The A13 port keeps the A14 identity
 PRODUCT_MODEL := SM-A145F
 PRODUCT_BRAND := samsung
 PRODUCT_MANUFACTURER := samsung
